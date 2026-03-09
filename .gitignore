@@ -1,0 +1,17 @@
+myvenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (optional but recommended)
+.env
+
+# OS files
+.DS_Store
+
+# IDE settings (optional)
+.vscode/
+.idea/
